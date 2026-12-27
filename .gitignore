@@ -1,0 +1,16 @@
+/data/
+/results/
+/figures/
+/cache/
+/.venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.fits
+*.h5
+*.nc
+*.bz2
+*.log
+*.pdf
+*.png
