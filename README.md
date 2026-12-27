@@ -1,4 +1,4 @@
-# GW-Reconnection
+# Gravitational Waves, Magnetic Reconnection and Solar Flares
 
 Reproduction scripts for *Limits on Gravitational-Wave Triggering of Magnetic Reconnection*.
 
